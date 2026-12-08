@@ -1,0 +1,532 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>きみ、なにもの？｜どこかで みたこと あるような…</title><style>
+*{box-sizing:border-box}body{margin:0;color:#243b35;background:#f7f5eb;font-family:"Yu Gothic",Meiryo,sans-serif;line-height:1.65}header{background:#213f39;color:#fff8df;border-bottom:4px solid #efb45e}.wrap{max-width:1120px;margin:auto;padding:0 24px}.bar{display:flex;justify-content:space-between;align-items:center;gap:15px;min-height:75px}.brand{font-family:"Yu Mincho",serif;font-weight:900;font-size:clamp(22px,3vw,34px);letter-spacing:.04em}.brand b{color:#edb36c;margin-right:6px}nav,.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}button,input{font:inherit}button{cursor:pointer;color:inherit;background:#fffdf4;border:1px solid #bdc9b7;border-radius:10px;font-weight:700;padding:9px 14px;min-height:44px}nav button{color:#f8f4dc;border:0;background:transparent}nav button.on{background:#406253}.primary{background:#255c48;color:white;border-color:#255c48}.gold{background:#ffe2a7;border-color:#cfaa67}button:disabled{opacity:.48;cursor:default}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b87617;outline-offset:2px}h1,h2,h3,p{margin:0}h1,h2{font-family:"Yu Mincho",serif}h1{font-size:clamp(26px,3.5vw,43px);line-height:1.4}.intro{margin:23px 0 18px}.intro p,.sub{color:#50665a}.spread{display:grid;grid-template-columns:1.28fr 1fr;gap:18px;align-items:start}.panel,.plate{background:#fffdf5;border:1px solid #c5cebd;border-radius:14px;overflow:hidden}.panel{padding:18px}.plate canvas{width:100%;height:auto;display:block}.plate .row{padding:10px 14px;justify-content:space-between;border-top:1px solid #ccd2c1}.panel h2{font-size:22px}.panel+.panel{margin-top:12px}.clue{padding:8px 0;border-top:1px solid #dde1d0}.clue:first-of-type{border:0}.clue summary{cursor:pointer;font-weight:700;color:#305443}.clue p{padding:5px 10px}.clue details summary{font-size:14px}.answers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:10px 0}.choice{font-size:14px;line-height:1.3;min-height:61px;padding:4px;overflow-wrap:anywhere}.choice span{display:block;font-size:19px}.choice[aria-pressed=true]{background:#d1e9cb;border:2px solid #376748}.answerbar{display:flex;justify-content:space-between;align-items:center}.status{padding:4px 0;color:#713b18}.tray{margin-top:16px}.center{text-align:center;padding:40px 15px}.center h2{margin-bottom:12px}.center p{margin:9px}.resultCard{padding:10px 0;border-top:1px solid #dde1d0}.resultCard strong{color:#285a48}.small{font-size:14px}.codes{margin:18px 0;color:#486052}.codes summary{cursor:pointer}.codes input{width:7em;padding:7px;border:1px solid #849783;border-radius:5px}.codes form{margin-top:8px}.bookgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:12px}.bookgrid details{background:#fffdf4;padding:15px;border:1px solid #c4cfbb;border-radius:10px}.bookgrid summary{font-weight:750;cursor:pointer}.bookgrid p{margin:10px 0}.sources{margin:26px 0;color:#53675a;font-size:14px}.sources a{color:#32694f;margin-right:12px}.sources summary{cursor:pointer}rt{font-size:.55em}.chip{font-size:14px;color:#577160}button:hover:enabled{filter:brightness(.96)}[hidden]{display:none!important}
+@media(max-width:780px){.wrap{padding:0 14px}.bar{flex-wrap:wrap;padding-top:8px;padding-bottom:6px;gap:2px}.brand{font-size:24px}.spread{grid-template-columns:1fr}.intro{margin:14px 0 10px}.panel{padding:14px}.spread{gap:12px}nav button{padding:6px 10px}.choice{font-size:15px}.plate .row{padding:7px 10px}.tray{margin-top:12px}}
+
+.storyPaper{background:#fffdf3;border:1px solid #b5bfa8;border-radius:18px;overflow:hidden}.sceneArt{height:86px;position:relative;overflow:hidden;background:linear-gradient(167deg,#233d4b 35%,#78958a 75%,#375e60 76%)}.sceneArt b{position:absolute;color:#f5e5a7;font-size:34px;left:12%;top:3px}.sceneArt i{position:absolute;width:42%;height:5px;border-radius:50%;background:#b3d0bc;bottom:8px;left:13%}.sceneArt i+i{left:56%;width:23%;bottom:15px}.sceneArt i:last-child{left:29%;width:13%;bottom:24px}.place1 .sceneArt{background:linear-gradient(135deg,#244438,#729780,#b8c8ac)}.place2 .sceneArt{background:linear-gradient(175deg,#334355 42%,#929ca3 43%,#576575 51%,#293845 52%)}.prose{padding:clamp(16px,4vw,30px)}.prose p{line-height:1.85;font-size:1.04rem}.prose .latest{border-left:3px solid #51795e;padding-left:12px}.slots{display:flex;flex-wrap:wrap;gap:6px;margin:.9rem 0}.slots span{padding:5px 9px;background:#edf0df;border-radius:8px;font-weight:bold}.role{margin:3px}.codes{margin-top:16px}.codes form{padding:12px}.codes input{max-width:7em}.reveal{animation:arrive .48s ease-out}@keyframes arrive{from{opacity:0;transform:scale(.95)}to{opacity:1;transform:scale(1)}}@media(prefers-reduced-motion:reduce){.reveal{animation:none}}.person{padding:.6rem 0;border-bottom:1px solid #d6d8ca}.person button{margin-left:auto}.bookgrid canvas{width:100%;height:auto;border-radius:10px}.bookgrid article h3{font-size:1rem}button[aria-pressed="true"]{outline:2px solid #42664d}#begin{margin-top:1rem}.playerInputs{display:grid;gap:.7em;margin:1em 0}.playerInputs input{max-width:12em;padding:.4em}.panel fieldset{border:1px solid #bbc9b7;border-radius:9px;margin:1em 0}.bookgrid button{margin:3px}button.brand{background:transparent;border:0}.roundTools{display:grid;justify-items:end;gap:5px;margin:0 0 10px}.roundTools button{font-size:.86rem;padding:.35rem .8rem}.liveScores{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:.3rem .7rem;font-size:.87rem;color:#315345}.liveScores span{overflow-wrap:anywhere}.speciesIcon{width:1.45em;height:1.45em;vertical-align:middle;object-fit:contain}
+.homeScene{position:relative;isolation:isolate;overflow:hidden;margin:24px 0 14px;border-radius:26px;background:#e5f0cf;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;border:1px solid #bfceb0}
+.homeText{padding:clamp(24px,4vw,52px);z-index:2}.homeText h1{font-family:inherit;font-size:clamp(32px,4vw,54px);letter-spacing:-.055em;line-height:1.24;color:#224b3c}.homeText p{margin:14px 0 20px;font-size:1.02rem}.homeText button{border-radius:30px;padding:10px 26px;background:#23583f;color:white;border:0;box-shadow:0 3px #153f2d}
+.meadow{position:relative;align-self:stretch;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 70% 30%,#fff0ac 0 16%,transparent 16.4%),radial-gradient(ellipse 90% 65% at 90% 110%,#a0bc85 0 95%,transparent 96%),radial-gradient(ellipse 84% 55% at 5% 103%,#c3d39b 0 95%,transparent 96%),#cde7da}
+.meadow canvas{position:relative;width:100%;height:auto;display:block;z-index:1}
+.homeLinks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:24px}.homeLinks button{border-radius:18px;padding:18px 20px;text-align:left;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:15px;background:#ffead0;border-color:#e4be8a}.homeLinks button+button{background:#e2edf6;border-color:#b7cddd}.homeLinks strong,.homeLinks small{display:block}.homeLinks strong{font-size:1.2rem}.homeLinks small{font-weight:500}.homeGlyph{font-size:27px}.homeLinks b{font-size:22px}
+@media(max-width:650px){.homeScene{margin-top:14px;grid-template-columns:1fr}.meadow{grid-row:1;height:clamp(145px,45vw,225px)}.meadow canvas{width:auto;height:119%;max-width:115%}.homeText{padding:18px 22px 22px}.homeText h1 br{display:none}.homeText p{margin:8px 0 13px}.homeLinks{grid-template-columns:1fr;gap:9px}.homeLinks button{padding:10px 16px}}
+.homeLinks #homeQuestions{background:#e3eefb;border-color:#b8cfe4}.homeLinks #homeDrawing{background:#ffe9d0;border-color:#e2c39b}.homeLinks #homeMake{background:#e6efda;border-color:#bdceaa}.slots .speciesIcon{vertical-align:middle}.brand{display:flex;align-items:center;text-align:left;line-height:1.1;color:#fff6de}.brand small{display:block;color:#e2debb;font:600 .75rem/1.55 sans-serif;letter-spacing:.04em}.bar{flex-wrap:wrap;padding-block:8px}.bar nav{gap:3px}.secretNames{margin-top:10px}.secretNames .slots{margin:.5rem 0}.secretNames .slots button[aria-expanded=true]{background:#d1e9cb}#speciesPreview{display:flex;align-items:center;gap:8px}#speciesPreview canvas{width:180px;max-width:66%;height:auto;border-radius:12px;background:#eef0dc}@media(max-width:650px){.bar nav{width:100%;justify-content:space-between}.bar nav button{font-size:clamp(12px,3.5vw,15px);padding:5px;min-height:40px}}
+</style><header><div class="wrap bar"><button class="brand" data-nav="home" aria-label="ホームに もどる"><b aria-hidden="true">✣</b><span>きみ、なにもの？<small>どこかで みたこと あるような…</small></span></button><nav aria-label="あそびかた"><button data-nav="quiz">おはなし</button><button data-nav="questions">しつもん</button><button data-nav="drawing">おえかき</button><button data-nav="make">つくる</button><button data-nav="book">ずかん</button></nav></div></header><main class="wrap" id="main"></main><footer style="text-align:center;margin:2rem 0 1rem;color:#52665a"><small>© 2026 きみ、なにもの？</small></footer><script>const animals=[
+ {name:'ホタル',mark:'✨',clue:'ひかるよ',detail:'おなかの うしろが、ぽうっと ひかる。',home:'この わざの ぬしは、りくで とぶ むし。',fact:'なかまに あいずを おくるとき、おなかの うしろを ひからせる ホタルが いるよ。',source:'https://www.nps.gov/cong/learn/nature/synchronous-fireflies-at-congaree.htm'},
+ {name:'チョウチンアンコウ',mark:'🐟',clue:'ひかるよ',detail:'あたまから のびた つりざおの さきが ひかる。',home:'この わざの ぬしは、ふかい うみの さかな。',fact:'メスは あたまの うえの ひかる かざりで、えものを おびきよせるよ。',source:'https://ocean.si.edu/ocean-life/fish/anglerfish-lure-prey-throughout-ocean'},
+ {name:'ホタルイカ',mark:'🦑',clue:'ひかるよ',detail:'うでの さきに、あおい ひかりが ともる。',home:'この わざの ぬしは、うみで およぐよ。',fact:'うでの さきの ほかに、おなかがわの はだや めの まわりにも、ひかる ところが あるよ。',source:'https://www.museum.yokosuka.kanagawa.jp/wp/wp-content/uploads/2020/12/s38-12_Inamura_1990.pdf'},
+ {name:'ヤマアラシ',mark:'🪡',clue:'みを まもるよ',detail:'せなかに、かたい はりが ずらり。',home:'この わざの ぬしは、りくで くらすよ。',fact:'はりは、けが かわったもの。てきに おそわれそうなとき、みを まもれるよ。',source:'https://animals.sandiegozoo.org/animals/porcupine'},
+ {name:'カメ',mark:'🐢',clue:'みを まもるよ',detail:'からだを おおう、かたい こうら。',home:'この とくちょうの ぬしには、りくに すむ なかまも、みずに すむ なかまも いるよ。',fact:'こうらは からだの いちぶ。ふくの ように ぬぐことは できないよ。',source:'https://animals.sandiegozoo.org/animals/turtle-and-tortoise'},
+ {name:'ウサギ',mark:'🐇',clue:'おとを きくよ',detail:'ながい みみが、ぴんと たっている。',home:'この とくちょうの ぬしは、りくで くらすよ。',fact:'ながい みみを おとの する ほうへ むけて、まわりの ようすを さぐるよ。',source:'https://spca.bc.ca/wp-content/uploads/youth-activity-animal-abilities-self-portrait.pdf'},
+ {name:'サイ',mark:'🦏',clue:'みを まもるよ',detail:'はなの うえに、がっしりした つの。',home:'この とくちょうの ぬしは、りくで くらすよ。',fact:'はなの うえに つのが あるよ。つのが ひとつの なかまと、ふたつの なかまが いるよ。',source:'https://animals.sandiegozoo.org/animals/rhinoceros'},
+ {name:'フクロモモンガ',mark:'🪂',clue:'そらを すすむよ',detail:'まえあしと うしろあしを ひろげると、うすい まくが ぴん。',home:'この わざの ぬしは、きの うえで くらすよ。',fact:'てくびと あしくびの あいだの まくを ひろげ、きから きへ すべるように とぶよ。',source:'https://animals.sandiegozoo.org/animals/sugar-glider'},
+ {name:'テッポウウオ',mark:'💧',clue:'えものを とるよ',detail:'くちから みずを とばして、えものを おとす。',home:'この わざの ぬしは、みずの なかの さかな。',fact:'みずの うえの えだに いる むしを ねらい、くちから みずを とばすよ。',source:'https://doi.org/10.1242/jeb.233718'}
+];
+const combinations=[];
+for(let a=0;a<animals.length;a++)for(let b=a+1;b<animals.length;b++)for(let c=b+1;c<animals.length;c++)combinations.push([a,b,c]);
+const key=ids=>ids.slice().sort((a,b)=>a-b).join('-');
+function codeFor(ids){return String(100+(combinations.findIndex(c=>key(c)===key(ids))*37+19)%84)}
+function decode(code){return combinations.find(c=>codeFor(c)===String(code))}
+function randomDeck(){const deck=combinations.slice();for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}return deck}
+
+
+animals.push({name:'ヤモリ',mark:'🦎',clue:'かべを のぼるよ',detail:'ゆびで つるつるの かべに ぴたり。',home:'この わざの ぬしは、りくで くらすよ。',fact:'ガラスを のぼれる ヤモリの ゆびには、とても ほそい けが ならんでいるよ。',source:'https://doi.org/10.1073/pnas.192252799'});
+animals.push(...[{"name":"カブトムシ","mark":"kabuto","clue":"つので もちあげる","detail":"あたまの つのは、さきが えだわかれ。","home":"きの しるに むしたちが あつまるよ。","fact":"オスは あいての からだの したに つのを いれて、もちあげるよ。","source":"https://www.forest-akita.jp/data/konchu/24-kabuto/kabuto.html"},{"name":"ゾウ","mark":"🐘","clue":"はなで つかむ","detail":"ながい はなが、ゆびの ように うごいた。","home":"もりや そうげんで くらす なかまが いるよ。","fact":"ながい はなで たべものを つかんで、くちへ はこぶよ。","source":"https://animals.sandiegozoo.org/animals/elephant"},{"name":"インドクジャク","mark":"🦚","clue":"かざりばねを ひろげる","detail":"めだまの ような もようが、おうぎの ように ひろがった。","home":"インドなどに すむ とりだよ。","fact":"オスの おおきな おうぎは、ほんとうの おばねを おおう、ながい かざりばねだよ。","source":"https://animals.sandiegozoo.org/animals/peafowl"},{"name":"シマスカンク","mark":"🦨","clue":"においで まもる","detail":"しろい しまの しっぽが すっと あがった。","home":"きたアメリカの もりや はらっぱに すんでいるよ。","fact":"みを まもるとき、おしりの ちかくから つよい においの えきを とばすよ。","source":"https://animals.sandiegozoo.org/animals/striped-skunk"},{"name":"ペリカン","mark":"pelican","clue":"ふくろで すくう","detail":"くちばしの したの ふくろが、みずで ふくらんだ。","home":"みずべで さかなを とる とりだよ。","fact":"くちばしの したの ふくろで さかなを すくい、みずを だしてから のみこむよ。","source":"https://animals.sandiegozoo.org/animals/pelican"}]);
+animals.push(...[
+ {
+  "name": "オオカバマダラ",
+  "mark": "🦋",
+  "clue": "だいだいいろの はねを ひらく",
+  "detail": "だいだいいろの はねに、くろい すじと しろい てんてん。",
+  "home": "はなの みつを すう チョウだよ。",
+  "fact": "はねの ふちの くろい ところに、しろい てんが ならぶよ。",
+  "source": "https://monarchjointventure.org/faq/monarch-biology/monarch-mimics"
+ },
+ {
+  "name": "ビーバー",
+  "mark": "🦫",
+  "clue": "しっぽで みずを たたく",
+  "detail": "しゃもじみたいに ひらたい しっぽ。",
+  "home": "かわや いけの そばで くらすよ。",
+  "fact": "きけんを しらせる とき、ひらたい しっぽで みずを たたくよ。",
+  "source": "https://nationalzoo.si.edu/animals/news/8-facts-celebrate-international-beaver-day"
+ },
+ {
+  "name": "ライオン",
+  "mark": "🦁",
+  "clue": "たてがみが ゆれる",
+  "detail": "かおの まわりを ぐるりと かこむ、ふさふさの たてがみ。",
+  "home": "アフリカの そうげんなどで くらすよ。",
+  "fact": "おとなの オスには、かおや くびの まわりに たてがみが はえるよ。",
+  "source": "https://animals.sandiegozoo.org/animals/lion"
+ },
+ {
+  "name": "シマウマ",
+  "mark": "🦓",
+  "clue": "しまの もようが ある",
+  "detail": "わきばらに、しろと くろの しましま。",
+  "home": "アフリカに すむ ウマの なかまだよ。",
+  "fact": "しまの ならびかたは、1とうずつ ちがうよ。",
+  "source": "https://animals.sandiegozoo.org/animals/zebra"
+ },
+ {
+  "name": "フタコブラクダ",
+  "mark": "🐫",
+  "clue": "せなかに こぶが ふたつ",
+  "detail": "せなかに、やまみたいな こぶが ふたつ。",
+  "home": "かわいた とちで くらすよ。",
+  "fact": "こぶに あぶらを たくわえ、たべものが すくない ときに つかうよ。",
+  "source": "https://animals.sandiegozoo.org/animals/camel"
+ }
+]);
+const recipes=[];
+for(let body=0;body<animals.length;body++)
+ for(let a=0;a<animals.length;a++)for(let b=a+1;b<animals.length;b++)
+  if(a!==body&&b!==body)recipes.push([body,a,b]);
+// Preserve the 15-species codes when extending the collection.
+const codesByRecipe=new Map(),recipesByCode=new Map();
+let oldIndex=0,nextCode=2365;
+for(const row of recipes){
+ const old=row.every(i=>i<15);
+ const code=String(old?1000+(oldIndex++*137+29)%1365:nextCode++);
+ codesByRecipe.set(row.join('-'),code);recipesByCode.set(code,row);
+}
+function recipeCode(ids){return codesByRecipe.get([ids[0],...ids.slice(1).sort((a,b)=>a-b)].join('-'))}
+function readCode(value){return value.length===3?decode(value):recipesByCode.get(value)}
+const places=[
+ {name:'よるの いけ',intro:'ちゃぷん。よるの いけの きしで、だれかが みずを のぞきこんでいる。'},
+ {name:'きりの もり',intro:'きりの もりで、きのはが かさり。きりの むこうを、ちいさな かげが よこぎった。'},
+ {name:'あめあがりの えき',intro:'さいごの れっしゃが いったあと。ホームの みずたまりに、ふしぎな おきゃくさんが うつった。'}
+];
+const scenes=[
+ ['かげの うしろで、ぽっと あかりが ともった。','くるりと むきを かえても、ちいさな あかりが ついていく。','よくみると、おなかの うしろが ひかっていた。'],
+ ['くらがりに、あかりが ひとつ ゆれている。','あたまを さげると、あかりも いっしょに さがった。','あたまの うえの つりざお、その さきが ひかっているよ。'],
+ ['ちらっ。あおい ひかりが みえた。','うでが ゆれると、あおい ひかりが わかれて うごいた。','うでの さきに、あおく ひかる つぶが ついている。'],
+ ['せなかの あたりに、とがった かげが いくつも みえる。','ものおとに おどろくと、せなかの とげが いっせいに たった。','せなかの かたい はりは、けが かわったものなんだ。'],
+ ['まあるい せなかに、こつんと きのみが あたった。','きのみは かたい せなかを ころころ すべりおちた。','せなかの こうらが、からだを しっかり まもっていた。'],
+ ['かさっ。おとが したほうを ふりむいた。','あたまの うえで、ながい ふたつの かげが ぴくり。','ながい みみが、おとの する ほうを むいている。'],
+ ['はなさきに とがった ものが みえた。','かおを もちあげると、つよそうな とんがりが はっきり みえた。','はなの うえから、ふとい つのが はえていたよ。'],
+ ['ふわり。かげが たかい ところから すべるように おりてきた。','てあしを いっぱいに ひろげると、かぜを うけて すすんだ。','てくびと あしくびの あいだに、うすい まくが はっているよ。'],
+ ['ぴしゃっ。どこからか みずが とんだ。','みずの すじが、えだの うえの むしに むかって のびる。','くちから みずを とばして、えだの むしを おとしたよ。'],
+ ['たての かべを、すいすい のぼっていく。','つるつるの ガラスでも、ゆびが ぴたりと くっついた。','ゆびの うらには、とても ほそい けが びっしり。']
+];
+scenes.push(...[["きの みきで、かたい つのが きらり。","つのが したから ぐいっと あがった。","えだわかれした つので、あいてを ひょいと もちあげた。"],["おちていた えだが ふわりと ういた。","ながい はなが えだに くるり。","ながい はなの さきで、はっぱを つまんで くちに はこんだ。"],["うしろで いろとりどりの まるが ゆれた。","かざりばねが いっせいに たちあがった。","めだまもようの はねを おうぎの ように ひろげた。"],["ふさふさの しっぽが ぴんと たった。","しまもようの せなかを むけた。","おしりの ほうから、つんと におう しぶきが とんだ。"],["おおきな くちばしが みずに はいった。","ふくろの なかで さかなが はねた。","くちばしの ふくろから みずを こぼし、さかなを ごくん。"]]);
+// Indexed like animals. Donors replace only their assigned body region.
+const featureSlots=['tail','lure','legs','back','back','ears','horn','flank','mouth','legs','horn','mouth','tail','tail','mouth'];
+featureSlots.push("wings","tail","mane","coat","back");
+scenes.push(...[
+ [
+  "はなの そばで、だいだいいろが ちらり。",
+  "はねが とじたり ひらいたり。",
+  "くろい すじで くぎられた はねの ふちに、しろい てんが ならんでいる。"
+ ],
+ [
+  "みずべで、ぱしゃん！",
+  "うしろの ひらたい ものが、みずを たたいた。",
+  "しゃもじの ような しっぽで、なかまに あいずを おくったよ。"
+ ],
+ [
+  "かぜに、ふさふさの けが ゆれた。",
+  "かおを ふると、まわりの けも いっしょに ゆれる。",
+  "くびの まわりに、りっぱな たてがみが ひろがっているよ。"
+ ],
+ [
+  "よこむきに なると、しましまが みえた。",
+  "しろ、くろ、しろ。からだの よこに ならんでいる。",
+  "しろと くろの しまが、わきばらで すこし ずつ まがっているよ。"
+ ],
+ [
+  "せなかに、ちいさな やまが みえる。",
+  "あるくと、ふたつの やまが ゆっさ、ゆっさ。",
+  "まるく もりあがった こぶが、せなかに ふたつ ならんでいるよ。"
+ ]
+]);
+function storyFor(ids){
+ if(key(ids)==='0-8-9')return {place:0,lines:[
+ 'よるの いけに、ふしぎな いきものが あらわれた。おしりに あかりを ともして、すいすい およいでいる。',
+ 'きしに あがった。あしあとが、ガラスの かべを まっすぐ のぼっていく。ぺたり。てんじょうで とまった。',
+ 'みずに もどって、えだの むしを じっと みると、くちから みずを ぴゅっ！ むしが ぽちゃんと いけに おちた。']};
+ const [a,b,c]=ids,place=ids.reduce((v,i)=>v*7+i+1,0)%places.length;
+ const mainHint=scenes[a][0]+' '+animals[a].detail;
+ return {place,lines:[places[place].intro+' '+mainHint,scenes[b][0]+' '+scenes[b][1]+' '+animals[b].detail,scenes[c][0]+' '+scenes[c][2]]}
+}
+
+</script><script>function paint(cv,ids,dark=false,scale=1,portrait=false){
+const c=cv.getContext('2d'),W=760,H=450;cv.width=W*scale;cv.height=H*scale;c.scale(scale,scale);
+// Each participant keeps its signature. Only ordinary body parts can be replaced.
+const replaced=new Set(ids.slice(1).map(i=>featureSlots[i]));
+const has=i=>ids.includes(i),nativeLegs=!replaced.has("legs")&&!has(2)&&!has(9),seed=ids.reduce((s,i)=>s*3+i+1,1);
+const ink='#263b35',skin=['#efa571','#86bca4','#f3c35d','#c6acae','#9fb4ca'][seed%5];
+function shape(d,fill,line=ink,lw=3){const p=new Path2D(d);c.lineJoin='round';c.lineCap='round';if(fill){c.fillStyle=fill;c.fill(p)}if(line){c.strokeStyle=line;c.lineWidth=lw;c.stroke(p)}}
+function oval(x,y,rx,ry,fill,stroke=null,angle=0){c.beginPath();c.ellipse(x,y,rx,ry,angle,0,Math.PI*2);c.fillStyle=fill;c.fill();if(stroke){c.strokeStyle=stroke;c.lineWidth=3;c.stroke()}}
+function glow(x,y,r,color){c.save();if(dark){c.shadowBlur=34;c.shadowColor=color}oval(x,y,r,r*.86,dark?color:'#ddd8a9',ink);if(dark)oval(x-2,y-2,r*.43,r*.4,'#fffbe5');c.restore()}
+if(!portrait){
+c.fillStyle=dark?'#243a40':'#e7e8d7';c.fillRect(0,0,W,H);
+c.save();c.strokeStyle=dark?'#52706a':'#bbc9b7';c.lineWidth=.8;
+for(let x=0;x<W;x+=28){c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke()}
+for(let y=0;y<H;y+=28){c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}c.restore();
+oval(389,221,192,192,dark?'#344b49':'#f0edda');
+for(let j=0;j<90;j++){const x=(j*173+seed*21)%W,y=(j*j*137+33)%H;oval(x,y,.8,.8,dark?'#698479':'#b6c4ae')}
+}
+const ground=portrait?"#a1b67b":dark?'#627366':'#b7c1a8';oval(385,346,161,11,ground);
+const main=ids[0], aquatic=[1,2,8].includes(main),insect=main===0||main===10||main===15,bird=main===12||main===14;
+const colors=['#494944','#54677b','#b87765','#95714d','#73936b','#d4af97','#89979a','#a48c76','#cdc3a1','#93ad78','#704431','#9da6a5','#398c95','#393b42','#e7dbc2','#45413d','#9a7050','#d5a150','#eee4d4','#caa06d'];
+const fur=colors[main]||skin;
+function leg(x,y,size=1){
+ c.save();c.translate(x,y);c.scale(size,size);
+ shape('M-13 -6 Q-13 12 -16 30 Q-20 40 -10 43 Q1 45 24 41 Q28 33 10 31 L7 28 L12 -3Z',fur);
+ c.restore()
+}
+if(main===8||main===1){
+ if(!replaced.has('tail'))shape('M279 209 L185 157 Q202 210 178 265 L286 237Z',main===1?'#778397':'#bda575');
+ if(!replaced.has('back'))shape('M289 192 L312 135 350 165 371 132 411 179Z',fur);
+}else if(main===7||main===9){
+ if(!replaced.has('tail'))shape(main===7?'M307 239 Q209 271 176 213 Q146 141 210 152 Q174 113 148 154 Q114 265 248 274 L304 266Z':'M305 235 Q228 262 155 230 Q112 203 120 182 Q100 201 129 237 Q189 299 304 272Z',fur);
+}else if(!aquatic&&!insect&&!bird){if(main===5&&!replaced.has('tail'))oval(267,248,28,25,'#eee3c9',ink);if(nativeLegs){leg(334,274,.94);leg(437,271,.9)}}
+if(has(3)){
+ for(let i=0;i<12;i++){const x=250+i*15,y=195-20*Math.sin(i/11*Math.PI);
+ shape('M'+x+' '+y+' l-28 -61 q21 12 44 59Z',i%2?'#55544e':'#d8cbaa')}
+}
+if(has(12)){for(let i=0;i<11;i++){const t=-2.95+i*.17,x=310+155*Math.cos(t),y=236+166*Math.sin(t);shape('M311 241 Q'+(x-24)+' '+(y+8)+' '+x+' '+y+' Q'+(x+23)+' '+(y-10)+' 311 241Z','#69a67b');oval(x,y,10,14,'#ceac64',ink,t+1.57);oval(x,y,5,8,'#287080',null,t+1.57)}}
+if(has(13)){c.save();if(has(12)){c.translate(279,240);c.rotate(-.72);c.translate(-279,-240)}shape('M283 245 Q154 224 195 121 Q216 80 158 77 Q266 39 259 151 Q249 196 306 204Z','#424148');shape('M251 207 Q191 172 219 110 Q229 77 198 72',null,'#eee7d8',10);c.restore()}
+if(bird&&nativeLegs){for(const x of [339,429])shape('M'+x+' 255 l-8 59 29 4 m-29 -4 19 12',null,'#a47e50',5)}
+const outlines=[
+ 'M227 252 Q217 213 280 185 Q391 127 470 160 Q512 130 546 151 Q573 162 576 190 Q580 219 531 228 Q483 272 349 287 Q263 292 227 252Z',
+ 'M253 240 Q229 128 361 119 Q483 102 542 150 Q569 169 588 206 Q558 208 537 221 Q561 241 577 234 Q541 292 459 305 Q323 335 253 240Z',
+ 'M185 215 Q253 183 317 156 Q404 123 470 155 L502 165 Q558 144 574 181 Q584 213 546 230 L492 249 Q393 278 289 250Z',
+ 'M240 257 Q223 203 272 174 Q336 136 425 171 Q478 179 491 159 Q521 148 535 170 L585 204 Q567 231 518 231 Q477 280 424 286 Q283 324 240 257Z',
+ 'M235 246 Q243 167 315 145 Q382 119 435 183 Q453 208 481 184 Q508 145 544 155 Q575 161 585 198 Q584 218 552 218 Q520 243 471 250 Q407 309 296 277Z',
+ 'M251 261 Q229 205 286 179 Q330 154 388 185 Q432 210 462 168 Q468 131 510 135 Q548 131 559 167 Q574 181 582 197 Q572 224 533 224 Q506 245 477 249 Q461 293 397 301 Q280 319 251 261Z',
+ 'M225 229 Q213 173 276 161 Q340 151 426 163 Q461 145 502 153 Q541 159 558 180 L588 194 Q600 224 563 230 L491 232 Q467 272 447 288 Q336 310 257 283Z',
+ 'M246 251 Q249 205 315 191 Q394 189 449 165 Q483 125 530 148 Q548 159 554 178 L582 193 Q573 210 528 225 Q482 265 430 282 Q317 303 246 251Z',
+ 'M242 222 Q307 154 411 147 Q496 131 545 167 L585 177 L573 195 Q555 212 534 231 Q447 270 352 264 Q287 257 242 222Z',
+ 'M237 246 Q300 210 376 205 Q441 199 472 163 Q501 143 548 160 L581 182 Q592 206 553 217 Q499 217 471 237 Q400 268 305 270 Q263 273 237 246Z'
+];
+outlines.push(
+'M230 249 Q238 162 356 153 Q441 151 477 173 Q533 137 570 172 Q587 201 548 222 Q443 256 337 274 Q249 281 230 249Z',
+'M219 231 Q217 155 300 143 Q378 134 454 155 Q522 117 561 157 Q591 192 561 226 L477 250 Q417 301 309 282 Q233 286 219 231Z',
+'M216 238 Q302 224 371 210 Q450 206 475 162 Q482 125 522 141 Q559 145 554 177 L582 188 L551 199 Q525 200 508 227 Q465 290 353 280Z',
+'M230 243 Q238 186 343 179 Q420 176 478 155 Q516 139 549 161 L584 190 Q563 217 518 224 Q455 267 347 279 Q250 289 230 243Z',
+'M217 216 Q335 198 403 218 Q459 231 467 168 Q480 130 531 147 Q555 151 555 182 Q549 205 517 212 Q509 267 445 284 Q326 305 217 216Z');
+outlines.push(
+ 'M229 231 Q291 203 407 199 Q466 194 485 163 Q519 139 544 161 Q567 185 545 205 Q518 223 478 216 Q334 261 229 231Z',
+ 'M233 248 Q241 177 330 172 Q399 162 456 186 Q479 143 521 149 Q549 145 563 174 L580 194 Q584 213 548 220 Q486 282 386 289 Q282 304 233 248Z',
+ 'M231 242 Q221 172 327 164 Q422 157 469 168 Q500 135 538 155 Q563 159 566 185 L587 199 Q591 219 553 223 Q492 271 424 282 Q284 297 231 242Z',
+ 'M237 248 Q235 181 300 170 Q360 158 419 177 L476 132 Q506 121 534 148 L580 193 Q588 217 559 218 L510 198 Q481 234 454 269 Q351 300 237 248Z',
+ 'M230 243 Q226 190 274 171 Q351 154 406 185 Q452 198 467 160 Q481 119 522 140 L571 175 Q595 192 579 207 Q560 218 527 200 Q493 246 464 276 Q334 303 230 243Z');
+if(has(16)){
+ shape('M282 242 Q246 249 224 263 Q177 243 139 261 Q102 282 126 301 Q160 328 221 292 Q248 273 286 263Z','#856248');
+ shape('M132 278l24 23m-4-37 34 33m-7-37 28 26m-55 15 43-40m-65 28 31-27',null,'#634939',2);
+}
+if(has(15)){
+ shape('M362 212 Q312 220 286 184 Q264 150 302 147 Q237 105 239 65 Q239 36 278 52 Q347 72 378 149 Q394 74 445 45 Q492 19 477 75 Q465 132 420 151 Q462 150 441 183 Q418 219 376 212Z','#ed9142','#35322e',8);
+ shape('M286 65 Q343 127 362 195 M305 104l35 8 M323 140l28 0 M452 55 Q411 126 377 196 M436 94l-33 9 M421 135l-28 4',null,'#45342d',4);
+ for(const [x,y] of [[278,70],[280,82],[286,96],[453,54],[453,68],[449,82]])oval(x,y,2.5,3.5,'#fff7df');
+}
+if(has(19)){
+ shape('M265 193 Q276 148 296 111 Q314 77 332 130 L346 156 Q355 153 370 112 Q389 76 407 129 L430 193Z','#c39059');
+}
+if(has(17)){
+ shape('M466 151 Q479 120 514 126 L527 118 535 134 Q562 134 574 160 L583 175 568 181 Q581 212 561 239 L549 233 536 253 524 242 508 265 499 246 484 258 477 237 Q443 232 445 205 L435 199 451 184 443 169Z','#a76635');
+}
+// With two leg donors the squid occupies the front half and the gecko the rear.
+if(has(2)){
+ const front=has(9), squidBody=main===2;
+ const center=squidBody?527:front?435:385;
+ const baseY=squidBody?222:main===9?246:258;
+ const spread=squidBody?4:front?6:13;
+ for(let i=0;i<10;i++){
+  const offset=i-4.5, rootX=center+offset*spread;
+  const tipX=rootX+offset*8+12, tipY=baseY+62+(i===1||i===8?25:0)+9*Math.cos(i);
+  const d='M'+rootX+' '+baseY+' C'+(rootX+9)+' '+(baseY+40)+' '+(tipX-22)+' '+(tipY+27)+' '+tipX+' '+tipY;
+  shape(d,null,ink,8);shape(d,null,'#c88074',5);
+  if(i===1||i===8){if(dark)glow(tipX,tipY,5,'#78e9fa');else oval(tipX,tipY,4,4,'#87dbe9',ink)}
+ }
+}
+if(has(9)){
+ for(const x of (has(2)?[289,332]:[299,456])){
+  const y=main===1||main===5?276:main===9?247:252;
+  shape('M'+x+' '+y+' q-16 19 -11 34 l16 11',null,ink,10);
+  shape('M'+x+' '+y+' q-16 19 -11 34 l16 11',null,'#91aa72',7);
+  for(let i=0;i<4;i++){
+   const tx=x-8+i*9,ty=y+56-Math.abs(i-1.5)*5;
+   shape('M'+(x+5)+' '+(y+45)+' L'+tx+' '+ty,null,'#637953',3);
+   oval(tx,ty,4,3,'#bed68f',ink)
+  }
+ }
+}
+shape(outlines[main],fur);
+if(main===11&&!replaced.has('ears'))shape('M491 155 Q449 131 443 180 Q439 230 472 223 Q495 205 491 155Z','#8b9695');
+if(bird)shape('M280 234 Q374 198 444 227 Q393 260 297 259Z',main===12?'#447b72':'#c3baa8');
+if(main===15){shape('M504 159q-8-23-17-25m32 22q7-20 20-25',null,ink,3)}
+if(insect){if(main!==15)shape('M243 247 Q308 171 453 164 Q416 209 289 254Z','#77664e');if(nativeLegs){c.save();if(main===15)c.translate(0,-26);for(let i=0;i<3;i++)shape('M'+(335+i*54)+' '+(258-i*8)+' q8 25 19 36 l20 0',null,ink,4);c.restore()}}
+if(main===1){for(let i=0;i<5;i++)shape('M'+(537+i*8)+' '+(222-i*3)+' l4 10 3 -12Z','#f4e9ce',ink,1)}
+if(main===8){for(let i=0;i<4;i++)shape('M'+(307+i*45)+' '+(183-i*6)+' l16 -6 -9 38 -8 3Z','#394d46',null)}
+if(main===2){shape('M211 204 Q243 144 320 163 L277 188Z','#d09782')}
+if(has(4)){shape('M247 238 Q245 169 318 149 Q393 133 433 211 L435 232 Q345 262 247 238Z','#708c65');shape('M253 219 Q345 236 424 211 M290 169 l18 33 -10 25 M343 153 l13 40 -11 30 M393 170 l-5 28 17 18 M308 202 l48 -9 32 5',null,'#485e44',3)}
+if(has(7))shape('M297 241 Q355 258 453 220 L501 256 Q454 276 417 317 Q363 281 283 309Z','#d89c7f');
+if(nativeLegs&&!aquatic&&!insect&&!bird){
+ leg(287,main===9?250:268,main===9?.83:1.17);leg(458,main===9?226:251,main===9?.85:1.17);
+ if(main===5)oval(315,264,38,28,'#c99f86',ink,-.38)
+}
+if(has(17)){shape('M485 147 Q466 162 469 185 Q469 212 494 227 L484 243 475 235 465 245 464 231 451 235 455 220 442 216 448 200 439 196 449 176 445 168 458 156Z','#aa6838')}
+if(main===16){shape('M555 213l4 11 8-2-1-11Z','#f3d8aa')}
+if(main===18)shape('M463 147l-3-15 9 3 1-12 8 6 4-12 12 15Z','#414440');
+if(has(18)){
+ c.save();c.clip(new Path2D(outlines[main]));c.translate(has(4)||has(7)?75:0,0);
+ const patch=main===18?'M220 150H445V294H220Z':'M294 196 Q330 186 378 193 L389 238 Q350 257 307 251Z';
+ shape(patch,'#f5efdf',null);c.clip(new Path2D(patch));
+ for(let i=0;i<(main===18?10:6);i++)shape('M'+((main===18?234:294)+i*(main===18?22:17))+ (main===18?' 149 q36 60 4 145 q50-65 11-145Z':' 185 q21 29 2 74 q32-33 9-74Z'),'#373a36',null);
+ c.restore()
+}
+if(has(5)){shape('M470 165 Q435 77 448 51 Q462 35 480 82 L493 151Z',fur);shape('M492 152 Q491 89 526 52 Q552 37 539 82 L510 159Z',fur);shape('M504 134 Q515 93 530 69',null,'#ce998d',6)}
+if(has(0)){c.save();if(has(12)||has(13))c.translate(0,10);shape('M251 233 Q219 213 206 230 Q204 252 240 263Z','#afbc78');glow(222,243,12,'#ebfb74');c.restore()}
+function horn(d,color,x,localX,localY,paired){
+ const face=new Path2D(outlines[main]);
+ c.save();c.setTransform(1,0,0,1,0,0);
+ let top=100;
+ while(x>510){while(top<220&&!c.isPointInPath(face,x,top))top++;if(top<220)break;x-=2;top=100}
+ c.restore();c.save();c.translate(x,top+5);
+ if(paired)c.scale(.82,.91);
+ c.translate(-localX,-localY);shape(d,color);c.restore()
+}
+if(has(6))horn('M543 180 Q563 163 566 126 Q584 158 570 190Z','#e3cfaa',has(10)?554:548,556,185,has(10));
+if(has(1)){shape('M516 151 Q526 63 581 70 Q606 71 606 97',null,ink,5);glow(606,104,12,'#fff09b')}
+if(has(10))horn('M539 165 Q553 146 562 113 L547 94 L562 103 L568 86 L573 105 L590 97 L573 116 Q574 153 559 174Z','#69412e',has(6)?531:538,549,169,has(6));
+if(has(11))shape('M552 186 Q584 174 586 213 Q583 290 632 253 Q614 304 581 276 Q563 263 566 216 Q566 202 552 205Z','#9da6a5');
+if(has(14)){shape('M542 185 L675 205 Q621 258 548 206Z','#e8b268');shape('M542 181 L676 203 L672 208 L544 193Z','#dfc195')}
+oval(518,178,12,13,'#fff1cc',ink);oval(521,179,6,8,ink);oval(524,175,2,2,'white');
+shape(main===8?'M545 194 Q565 189 582 178':'M544 205 Q561 212 577 200',null,ink,2.6);
+if(has(8)){c.save();if(has(14)){c.translate(669,205);c.scale(.60,.72);c.translate(-582,-201)};shape('M582 '+(main===8?180:201)+' Q622 162 656 146',null,'#59a8bb',4);for(let i=0;i<4;i++)oval(662+i*9,143-i*5,3.4-i*.4,2,'#76b8c5');c.restore()}
+
+if(portrait)return;
+c.save();c.strokeStyle=dark?'#a8baa0':'#718773';c.lineWidth=1.2;for(let x=50;x<720;x+=12){c.beginPath();c.moveTo(x,399);c.lineTo(x,399+(x%60===2?10:5));c.stroke()}c.restore();
+}
+</script><script>'use strict';
+const $=s=>document.querySelector(s), main=$('#main');
+const found=new Set();
+try{const v=JSON.parse(localStorage.getItem('mix-zukan-found-v1')||'[]');if(Array.isArray(v))v.filter(i=>Number.isInteger(i)&&animals[i]).forEach(i=>found.add(i))}catch{}
+let mode='home',recipe=[],dark=false,deck=[];
+function makeRound(ids){ids=[ids[0],...ids.slice(1).sort((a,b)=>a-b)];return {ids,story:storyFor(ids),step:0,locked:[],pending:null,done:false,passing:false}}
+let round=null;
+function heading(title,sub){return '<div class="intro"><h1>'+title+'</h1><p>'+sub+'</p></div>'}
+function imageBox(){return '<section class="plate"><canvas id="animal" width="760" height="450" aria-label="みっつの とくちょうを まぜた いきもの"></canvas><div class="row"><span class="chip">そうぞうの いきもの</span><button id="light"></button></div></section>'}
+function draw(ids){const cv=$('#animal');if(ids.length)paint(cv,ids,dark);else cv.hidden=true;const light=$('#light');light.disabled=!ids.length;light.textContent=dark?'☀ あかるくする':'☾ くらくする';light.onclick=()=>{dark=!dark;draw(ids)}}
+function menu(m){mode=m;dark=false;show()}
+const homeExample=[5,4,12];
+function randomPuzzle(){
+ if(!deck.length){
+  for(let a=0;a<animals.length;a++)for(let b=a+1;b<animals.length;b++)for(let c=b+1;c<animals.length;c++){if(key([a,b,c])!==key(homeExample))deck.push([a,b,c])}
+  for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}
+  const last=deck.length-1;
+  if(round && key(deck[last])===key(round.ids))[deck[0],deck[last]]=[deck[last],deck[0]]
+ }
+ const ids=deck.pop(),body=Math.floor(Math.random()*3);ids.unshift(ids.splice(body,1)[0]);return ids
+}
+function next(){start(randomPuzzle())}
+const iconCache=new Map();
+function animalIcon(animal){
+ const kind=animal.mark;
+ if(kind!=='kabuto'&&kind!=='pelican')return kind;
+ if(!iconCache.has(kind)){
+  const cv=document.createElement('canvas');cv.width=cv.height=96;
+  const ctx=cv.getContext('2d');ctx.scale(2,2);ctx.lineCap='round';ctx.lineJoin='round';
+  function path(d,fill,stroke='#392f28',width=1.5){
+   const p=new Path2D(d);if(fill){ctx.fillStyle=fill;ctx.fill(p)}
+   if(stroke){ctx.lineWidth=width;ctx.strokeStyle=stroke;ctx.stroke(p)}
+  }
+  if(kind==='pelican'){
+   path('M12 38l-1 5 6-1m5-5 1 6 5-1',null,'#b57a3a',2);
+   path('M3 27q8 3 16-1 4-2 3-11-1-9 6-10 7-1 8 7l-4 5q-2 7 0 12 0 10-12 11Q8 41 3 27Z','#fff5da');
+   path('M6 29q9 1 17-2-2 10-13 9Z','#a1abad','#626e6b');
+   path('M30 12l16 5q-3 11-15 5l-4-5Z','#f4ad54');
+   path('M29 12l17 4-1 3-17-3Z','#f7ca72');
+   path('M31 8a1.45 1.45 0 1 0 .1 0Z','#293936');
+  }else{
+   path('M21 21l-7-6-2-5m8 17-10-2-4-5m13 13-11 3-4 5M31 22l7 1 6-3m-14 9 9 3 3 5m-17-3 6 7 1 4',null,'#493025',2.1);
+   path('M21 19q8-4 12 3 4 9-5 18-7 7-14 2-6-5-1-14Z','#754632');
+   path('M28 24Q23 35 16 41',null,'#382723');
+   path('M18 23q-1-8 8-10 8-1 10 6l-3 6q-8-6-15-2Z','#593722');
+   path('M25 15q-1-6 5-6l4 1 3-5-2-3 4 1 3-3 0 5 4-1-2 4-5 1-4 7Z','#553323');
+   path('M15 32q1-4 4-6',null,'#bd8d64',2);
+  }
+  iconCache.set(kind,cv.toDataURL('image/png'))
+ }
+ return '<img class="speciesIcon" alt="" src="'+iconCache.get(kind)+'">';
+}
+function grid(active,blocked=[]){return '<div class="answers">'+animals.map((a,i)=>'<button data-id="'+i+'" class="choice" aria-pressed="'+active.includes(i)+'" '+(blocked.includes(i)?'disabled':'')+'><span aria-hidden="true">'+animalIcon(a)+'</span>'+a.name+'</button>').join('')+'</div>'}
+function clicks(fn){document.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>fn(Number(b.dataset.id)))}
+function finish(){if(round.done)return;round.done=true;storageOK=remember('met',round.ids);rounds++;if(points)group.forEach((_,i)=>totals[i]+=earned(i));round.ids.forEach(i=>found.add(i));try{localStorage.setItem('mix-zukan-found-v1',JSON.stringify([...found]))}catch{}dark=round.ids.some(i=>i<3);show()}
+function maker(){
+ main.innerHTML=heading('もんだいを つくろう','さいしょの 1ぴきが メインの からだ。あと 2ひきから、とくちょうを ひとつずつ もらうよ。メインの とくちょうも のこるよ。')+'<div class="spread"><div>'+(recipe.length?imageBox():'<div class="panel center"><h2>どんな からだに する？</h2><p>まず 1ぴき えらんでね。</p></div>')+'</div><section class="panel"><h2>'+(!recipe.length?'メインを えらぶ':'とくちょうを まぜる')+'</h2>'+grid(recipe)+'<div class="slots">'+[0,1,2].map((n)=>'<span>'+(n===0?'メイン　':'')+(animals[recipe[n]]?.name||'？')+'</span>').join('')+'</div><div id="roles"></div><div class="row"><button class="primary" id="give" '+(recipe.length!==3?'disabled':'')+'>このこで できあがり</button></div><p id="msg" role="status"></p></section></div>';
+ if(recipe.length)draw(recipe);
+ clicks(i=>{if(recipe.includes(i))recipe.splice(recipe.indexOf(i),1);else if(recipe.length<3)recipe.push(i);else{$('#msg').textContent='ひとつ はずすと、いれかえられるよ。';return}maker()});
+ $('#roles').innerHTML=recipe.slice(1).map(i=>'<button class="role" data-main="'+i+'">'+animals[i].name+'を メインに</button>').join('');
+ document.querySelectorAll('[data-main]').forEach(b=>b.onclick=()=>{const i=Number(b.dataset.main);recipe.splice(recipe.indexOf(i),1);recipe.unshift(i);maker()});
+ $('#give').onclick=()=>{if(recipe.length===3){storageOK=remember('made',recipe);menu('handoff')}}
+}
+let people=1, target=null, group=[], active=-1, started=false, shelfTab='mix',storageOK=true;
+let points=true,totals=[],rounds=0,playerNames=['','','',''];
+
+const groupGames={
+ questions:{title:'しつもんで あてる',role:'しゅつだいする ひと',intro:'ひとりだけ えを みるよ。ほかの ひとは めを とじてね。',peek:'こっそり えを みる'},
+ drawing:{title:'おえかきで あてる',role:'えを かく ひと',intro:'かみと えんぴつを よういしてね。おだいを みるのは、えを かく ひとだけ！',peek:'こっそり おだいを みる'}
+};
+let party;
+function newParty(kind){
+ party={kind,ids:randomPuzzle(),guesses:[],stage:'pass'};
+ menu('party')
+}
+function partyScreen(){
+ const {kind,ids,guesses,stage}=party, game=groupGames[kind], questions=kind==='questions';
+ const advance=next=>{party.stage=next;show()};
+ if(stage==='pass'){
+  main.innerHTML=heading(game.title,game.intro)+'<section class="panel center"><h2>'+game.role+'に わたしてね</h2><button class="primary" id="peek">'+game.peek+'</button></section>';
+  $('#peek').onclick=()=>advance('secret');return
+ }
+ if(stage==='secret'){
+  const names=ids.map(i=>questions
+   ? '<span>'+animalIcon(animals[i])+' '+animals[i].name+'</span>'
+   : '<button data-glimpse="'+i+'" aria-expanded="false" aria-controls="speciesPreview">'+animals[i].name+'</button>').join('');
+  const content=(questions?imageBox():'')+'<section class="panel secretNames"><h2>'+(questions?'まざっている 3びき':'おだいの 3びき')+'</h2>'+(questions?'':'<p>なまえを おすと、そのこの えを ちらっと みられるよ。</p>')+'<div class="slots">'+names+'</div>'+(questions?'':'<div id="speciesPreview" hidden><canvas role="img"></canvas><button id="closePreview">とじる</button></div>')+'</section>';
+  main.innerHTML=heading(game.title,questions?'いきものの なまえは ひみつ。かたちや いろを よく みてね。':'この 3びきを まぜた いきものを、かみに かこう。どんな すがたでも いいよ。')+content+'<div class="row tray"><button id="hideSecret" class="primary">'+(questions?'えを かくす':'おだいを かくす')+' → みんなの ばん</button></div>';
+  if(questions)draw(ids);
+  else{
+   const box=$('#speciesPreview'),canvas=box.querySelector('canvas');
+   const buttons=Array.from(main.querySelectorAll('[data-glimpse]'));
+   function choose(button){
+    const open=button && button.getAttribute('aria-expanded')!=='true';
+    buttons.forEach(el=>el.setAttribute('aria-expanded',String(!!open && el===button)));
+    box.hidden=!open;
+    if(open){const i=Number(button.dataset.glimpse);canvas.setAttribute('aria-label',animals[i].name);paint(canvas,[i],false,.65,true)}
+   }
+   buttons.forEach(button=>button.onclick=()=>choose(button));
+   $('#closePreview').onclick=()=>{const current=buttons.find(button=>button.getAttribute('aria-expanded')==='true');choose(null);if(current)current.focus()};
+  }
+  $('#hideSecret').onclick=()=>advance('guess');return
+ }
+ if(stage==='guess'){
+  main.innerHTML=heading(game.title,questions?'えを みた ひとに しつもんしよう。こたえる ひとは、なまえを いわずに おしえてね。':'かいた えを みんなに みせてね。どの 3びきが まざっているかな？')+
+   (questions?'<section class="panel"><h2>こんな しつもんは どう？</h2><p>「しっぽは ある？」「なにいろ？」「ふわふわ？ つるつる？」</p></section>':'')+
+   '<section class="panel"><div class="answerbar"><h2>みんなで 3びき えらぼう</h2><span id="guessCount" aria-live="polite"></span></div>'+grid(guesses)+'<div class="row"><button id="partyReveal" class="primary">こたえあわせ</button><button id="againPeek">'+(questions?'しゅつだいする ひとが みなおす':'かく ひとが おだいを みなおす')+'</button></div></section>';
+  const sync=()=>{document.querySelectorAll('[data-id]').forEach(b=>{const selected=guesses.includes(Number(b.dataset.id));b.setAttribute('aria-pressed',String(selected));b.disabled=guesses.length===3&&!selected});$('#guessCount').textContent=guesses.length+' / 3';$('#partyReveal').disabled=guesses.length!==3};
+  clicks(i=>{const k=guesses.indexOf(i);if(k>=0)guesses.splice(k,1);else if(guesses.length<3)guesses.push(i);sync()});sync();
+  $('#againPeek').onclick=()=>advance('pass');
+  $('#partyReveal').onclick=()=>{if(questions)remember('met',ids);advance('result')};return
+ }
+ const hits=guesses.filter(i=>ids.includes(i)).length;
+ main.innerHTML=heading('こたえあわせ',ids.map(i=>animals[i].name).join(' × '))+
+ '<div class="spread"><div>'+(questions?'':'<h2>ずかんが えがくと…</h2>')+imageBox()+'</div><section class="panel"><h2>'+hits+'びき あたり！</h2><p>'+guesses.map(i=>(ids.includes(i)?'○ ':'× ')+animals[i].name).join('　')+'</p><div class="row tray">'+(questions?'<button id="partyKeep">ずかんに のせる</button>':'')+'<button class="primary" id="partyNext">こうたいして もういちど</button></div></section></div>';
+ draw(ids);
+ if(questions)$('#partyKeep').onclick=e=>{const ok=keep(ids);e.currentTarget.textContent=ok?'ずかんに のったよ':'ほぞん できなかったよ';e.currentTarget.disabled=ok};
+ $('#partyNext').onclick=()=>newParty(kind)
+}
+
+function home(){
+
+ main.innerHTML='<section class="homeScene"><div class="homeText"><h1>どの 3びきが<br> かくれてる？</h1><p>みほんは、ウサギと カメと クジャク。<br>おはなし・しつもん・おえかきで あてよう！</p><button id="homeQuiz">おはなしで あてる</button></div><div class="meadow"><canvas id="homeAnimal" role="img" aria-label="みほん。ウサギに カメの こうらと クジャクの はね。"></canvas></div></section><div class="homeLinks"><button id="homeQuestions"><span class="homeGlyph" aria-hidden="true">💬</span><span><strong>しつもんで あてる</strong><small>えを みた ひとに きいてみよう</small></span><b aria-hidden="true">›</b></button><button id="homeDrawing"><span class="homeGlyph" aria-hidden="true">✏️</span><span><strong>おえかきで あてる</strong><small>かみに かいて みせあおう</small></span><b aria-hidden="true">›</b></button><button id="homeMake"><span class="homeGlyph" aria-hidden="true">🎨</span><span><strong>つくる</strong><small>すきな 3びきを まぜよう</small></span><b aria-hidden="true">›</b></button><button id="homeBook"><span class="homeGlyph" aria-hidden="true">📖</span><span><strong>ずかん</strong><small>あつめた いきものを みよう</small></span><b aria-hidden="true">›</b></button></div>';
+ paint($('#homeAnimal'),homeExample,false,1,true);
+ $('#homeQuestions').onclick=()=>newParty('questions');$('#homeDrawing').onclick=()=>newParty('drawing');
+ $('#homeQuiz').onclick=()=>setup(null);$('#homeMake').onclick=()=>menu('make');$('#homeBook').onclick=()=>menu('book')
+}
+function restart(){setup(null)}
+function readRecent(kind){try{const v=JSON.parse(localStorage.getItem('mix-recent-'+kind)||'[]');return Array.isArray(v)?v.filter(r=>Array.isArray(r)&&r.length===3&&new Set(r).size===3&&r.every(i=>Number.isInteger(i)&&animals[i])).slice(0,10):[]}catch{return []}}
+function remember(kind,ids){const key=labelKey(ids),recent=readRecent(kind).filter(r=>labelKey(r)!==key);
+ try{localStorage.setItem('mix-recent-'+kind,JSON.stringify([ids,...recent].slice(0,10)));return true}catch{return false}}
+function escaped(value){return value.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function earned(i){return group[i].filter(id=>round.ids.includes(id)).length}
+function leaders(){
+ const max=Math.max(...totals),winners=totals.map((t,i)=>t===max?player(i):null).filter(Boolean);
+ return people===1?'ごうけい '+max+'てん':(winners.length>1?'どうてん 1い　':'1い　')+winners.join('・')+'　'+max+'てん'
+}
+function finalScores(){main.innerHTML=heading('さいごの けっか',rounds+'もん あそんだよ。')+'<section class="panel"><h2>'+leaders()+'</h2>'+totals.map((t,i)=>'<p>'+player(i)+'　'+t+'てん</p>').join('')+'<button id="again">はじめから あそぶ</button></section>';$('#again').onclick=restart}
+const shelfKey='mix-zukan-shelf-v1';
+function shelf(){
+ try{const v=JSON.parse(localStorage.getItem(shelfKey)||'[]');return Array.isArray(v)?v.filter(r=>Array.isArray(r)&&r.length===3&&new Set(r).size===3&&r.every(i=>Number.isInteger(i)&&animals[i])):[]}catch{return []}
+}
+function keep(ids){
+ const all=shelf(), canonical=[ids[0],...ids.slice(1).sort((a,b)=>a-b)];
+ if(all.some(r=>r.join()===canonical.join()))return true;
+ try{localStorage.setItem(shelfKey,JSON.stringify([canonical,...all]));return true}catch{return false}
+}
+function setup(ids){target=ids?ids.slice():null;started=false;menu('quiz')}
+function lobby(){
+ main.innerHTML=heading('なんにんで あそぶ？','1だいを みんなで つかうよ。こたえる ひとの かずを えらんでね。')+'<section class="panel"><div class="row">'+[1,2,3,4].map(n=>'<button data-count="'+n+'" aria-pressed="'+(n===people)+'">'+n+'にん</button>').join('')+'</div><div class="playerInputs">'+Array.from({length:people},(_,i)=>'<label>プレイヤー '+(i+1)+' の なまえ <input data-player="'+i+'" maxlength="16" value="'+escaped(playerNames[i])+'"></label>').join('')+'</div><fieldset><legend>あそびかた</legend><label><input type="radio" name="points" id="withPoints" '+(points?'checked':'')+'> てんすう あり</label> <label><input type="radio" name="points" id="noPoints" '+(!points?'checked':'')+'> てんすう なし</label></fieldset><button id="begin" class="primary">おはなしを はじめる</button></section>';
+ document.querySelectorAll('[data-count]').forEach(b=>b.onclick=()=>{people=Number(b.dataset.count);lobby()});
+ document.querySelectorAll('[data-player]').forEach(el=>el.oninput=()=>{playerNames[Number(el.dataset.player)]=el.value.slice(0,16)});
+ $('#withPoints').onchange=()=>{points=true};$('#noPoints').onchange=()=>{points=false};
+ $('#begin').onclick=()=>{rounds=0;totals=Array(people).fill(0);start(target||randomPuzzle())}
+}
+function start(ids){started=true;round=makeRound(ids);group=Array.from({length:people},()=>[]);active=-1;menu('quiz')}
+function player(i){return escaped(playerNames[i].trim())||'プレイヤー '+(i+1)}
+function answers(){
+ if(active<0)return group.map((list,i)=>'<div class="row person"><strong>'+player(i)+'</strong><span>'+list.length+' / 3</span><button data-person="'+i+'">'+(list.length?'えらびなおす':'えらぶ')+'</button></div>').join('');
+ const list=group[active];
+ const blocked=list.length===3?animals.map((_,i)=>i).filter(i=>!list.includes(i)):[];
+ return '<h3>'+player(active)+' の よそう　'+list.length+' / 3</h3><p>タップして えらぼう。もういちど タップすると はずせるよ。</p>'+grid(list,blocked)+'<button id="cancel" class="primary">とじる</button>'
+}
+function quiz(){
+ if(!started){lobby();return}if(round.done){result();return}
+ const story=round.story,stage=round.step,full=group.every(r=>r.length===3);
+ main.innerHTML=heading('おはなしクイズ','かくれている 3びきは だれ？')+'<div class="spread"><section class="storyPaper place'+story.place+'"><div class="sceneArt" aria-hidden="true"><b>☾</b><i></i><i></i><i></i></div><div class="prose"><small>おはなし '+(stage+1)+' / 3</small><h2>'+places[story.place].name+'</h2>'+story.lines.slice(0,stage+1).map((line,i)=>'<p class="'+(stage===i?'latest':'')+'">'+line+'</p>').join('')+(stage<2&&active<0?'<button id="more">つぎの おはなしを よむ</button>':'')+'</div></section><div><div class="roundTools"><button id="restart">はじめから</button>'+(points?'<div class="liveScores" aria-label="いまの ごうけい">'+totals.map((n,i)=>'<span>'+player(i)+'　'+n+'てん</span>').join('')+'</div>':'')+'</div><section class="panel"><h2>みんなの こたえ</h2><p>わかったら じぶんの ボタンを おしてね。こたえあわせ まで、なんどでも えらびなおせるよ。</p>'+answers()+(active<0&&(stage===2||full)?(round.passing?'<p>まだ あいている わくが あるよ。みんな いいかな？</p><button id="reveal">せいかいを みる</button> <button id="stay">まだ かんがえる</button>':'<button id="end" class="primary">みんなで こたえあわせ</button>'):'')+'</section></div></div>';
+ $('#restart').onclick=restart;
+ document.querySelectorAll('[data-person]').forEach(b=>b.onclick=()=>{active=Number(b.dataset.person);round.passing=false;quiz()});
+ if(active>=0){
+  clicks(i=>{
+   const list=group[active],index=list.indexOf(i);
+   if(index>=0)list.splice(index,1);
+   else if(list.length<3)list.push(i);
+   quiz();
+   const button=document.querySelector('[data-id="'+i+'"]');
+   if(button && !button.disabled)button.focus();
+  });
+  $('#cancel').onclick=()=>{active=-1;quiz()}
+ }
+ if($('#more'))$('#more').onclick=()=>{round.step++;quiz()};
+ if($('#end'))$('#end').onclick=()=>{if(full)finish();else{round.passing=true;quiz()}};
+ if($('#reveal'))$('#reveal').onclick=finish;
+ if($('#stay'))$('#stay').onclick=()=>{round.passing=false;quiz()}
+}
+function result(){
+ const ids=round.ids;main.innerHTML=heading('じゃーん！ このこでした。',ids.map(i=>animals[i].name).join(' × '))+'<div class="spread"><div class="reveal">'+imageBox()+'</div><section class="panel"><h2>みんなの けっか</h2>'+group.map((list,i)=>'<div class="resultCard"><strong>'+player(i)+(points?'　こんかい '+earned(i)+'てん ／ ごうけい '+totals[i]+'てん':'')+'</strong><p>'+(list.map(j=>(ids.includes(j)?'○ ':'× ')+animals[j].name).join('　')||'パス')+'</p></div>').join('')+'<button id="collect">このこを ずかんに のせる</button> <button id="next" class="primary">つぎの もんだい</button> <button id="resize">はじめから</button> '+(points?'<button id="finishGame">ゲームを おえて けっかを みる</button>':'')+(!storageOK?'<p>りれきを ほぞん できなかったよ。</p>':'')+'</section></div>';draw(ids);
+ $('#collect').onclick=()=>{$('#collect').textContent=keep(ids)?'ずかんに のったよ':'ほぞん できなかったよ'};$('#next').onclick=next;$('#resize').onclick=restart;if(points)$('#finishGame').onclick=()=>{started=false;target=null;menu('final')}
+}
+function handoff(){main.innerHTML=heading('もんだいが できた！',storageOK?'さいきん つくった こに のったよ。あてる ひとに わたしてね。':'このたんまつには ほぞん できなかったよ。もんだいは あそべるよ。')+'<button class="primary" id="play">この もんだいで あそぶ</button> <button id="saveMade">ずかんに のせる</button>';$('#saveMade').onclick=()=>{$('#saveMade').textContent=keep(recipe)?'ずかんに のったよ':'ほぞん できなかったよ'};$('#play').onclick=()=>setup(recipe)}
+const nameKey='mix-zukan-names-v1';
+let albumPage=0;
+function names(){
+ try{const v=JSON.parse(localStorage.getItem(nameKey)||'{}');return v && typeof v==='object'&&!Array.isArray(v)?v:{}}catch{return {}}
+}
+function labelKey(r){return [r[0],...r.slice(1).sort((a,b)=>a-b)].join('-')}
+function book(){
+ const recent=['made','met'].includes(shelfTab),all=recent?readRecent(shelfTab):shelf(),mix=shelfTab!=='real',labels=names(),size=12;albumPage=Math.min(albumPage,Math.max(0,Math.ceil(all.length/size)-1));const offset=albumPage*size;
+ main.innerHTML=heading('いきものずかん',mix?(recent?'さいきんの 10しゅるい　':'あつめた まぜもの　')+all.length+'ひき':'であった いきもの　'+found.size+' / '+animals.length)+'<div class="row"><button id="mixTab" aria-pressed="'+(shelfTab==='mix')+'">まぜた いきもの</button><button id="realTab" aria-pressed="'+!mix+'">もとの いきもの</button><button id="metTab" aria-pressed="'+(shelfTab==='met')+'">さいきん であった こ</button><button id="madeTab" aria-pressed="'+(shelfTab==='made')+'">さいきん つくった こ</button></div>'+(mix?(all.length?'<div class="bookgrid">'+all.slice(offset,offset+size).map((r,j)=>{const k=offset+j;return '<article class="panel"><canvas data-pic="'+k+'" width="760" height="450" aria-label="'+animals[r[0]].name+'が メインの まぜもの"></canvas><h3 data-title="'+k+'"></h3><p>'+r.map(i=>animals[i].name).join(' × ')+'</p><details><summary>なまえを つける・かえる</summary><form data-name="'+k+'"><label>なまえ <input maxlength="24"></label> <button>ほぞん</button><small role="status"></small></form></details><button data-repeat="'+k+'">このこを しゅつだい</button> '+(recent?'<button data-add="'+k+'">ずかんに のせる</button>':'<button data-remove="'+k+'">ずかんから はずす</button>')+'</article>'}).join('')+'</div>'+(all.length>size?'<div class="row"><button id="prevPage" '+(offset===0?'disabled':'')+'>まえ</button><span>'+(albumPage+1)+' / '+Math.ceil(all.length/size)+'</span><button id="nextPage" '+(offset+size>=all.length?'disabled':'')+'>つぎ</button></div>':''):'<p>まだ ここに いきものは いないよ。</p>'):'<div class="bookgrid">'+animals.map((a,i)=>'<details data-spec="'+i+'"><summary>'+animalIcon(a)+' '+a.name+(found.has(i)?' ✓':'')+'</summary><canvas width="760" height="450" aria-label="'+a.name+'の イラスト"></canvas><p>'+a.fact+'</p><p>'+a.home+'</p></details>').join('')+'</div>');
+ if($('#prevPage'))$('#prevPage').onclick=()=>{albumPage--;book()};
+ if($('#nextPage'))$('#nextPage').onclick=()=>{albumPage++;book()};
+ document.querySelectorAll('[data-name]').forEach(form=>{
+  const k=Number(form.dataset.name), id=labelKey(all[k]), input=form.querySelector('input'), title=document.querySelector('[data-title="'+k+'"]');
+  if(recent)form.closest('details').hidden=true;input.value=typeof labels[id]==='string'?labels[id]:'';
+  title.textContent=input.value||'まぜもの';
+  form.onsubmit=e=>{e.preventDefault();const value=input.value.trim().slice(0,24),updated=names();if(value)updated[id]=value;else delete updated[id];
+   const status=form.querySelector('small');
+   try{localStorage.setItem(nameKey,JSON.stringify(updated));title.textContent=value||'まぜもの';input.value=value;status.textContent=' ほぞんしたよ。'}catch{status.textContent=' ほぞん できなかったよ。'}
+  }
+ });
+ $('#metTab').onclick=()=>{shelfTab='met';albumPage=0;book()};
+ $('#madeTab').onclick=()=>{shelfTab='made';albumPage=0;book()};
+ document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{b.textContent=keep(all[Number(b.dataset.add)])?'ずかんに のったよ':'ほぞん できなかったよ'});
+ document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{
+  const id=labelKey(all[Number(b.dataset.remove)]);
+  try{localStorage.setItem(shelfKey,JSON.stringify(shelf().filter(r=>labelKey(r)!==id)));book()}catch{b.textContent='はずせなかったよ'}
+ });
+ $('#mixTab').onclick=()=>{shelfTab='mix';book()};$('#realTab').onclick=()=>{shelfTab='real';book()};
+ document.querySelectorAll('[data-repeat]').forEach(b=>b.onclick=()=>setup(all[Number(b.dataset.repeat)]));
+ document.querySelectorAll('[data-pic]').forEach(cv=>paint(cv,all[Number(cv.dataset.pic)],false,.35));
+ document.querySelectorAll('[data-spec]').forEach(d=>d.ontoggle=()=>{if(d.open)paint(d.querySelector('canvas'),[Number(d.dataset.spec)],false)})
+}
+
+
+function show(){document.querySelectorAll('[data-nav]').forEach(b=>b.classList.toggle('on',b.dataset.nav===(mode==='party'?party.kind:mode==='handoff'?'make':mode)));({home,quiz,party:partyScreen,make:maker,handoff,book,final:finalScores})[mode]();window.scrollTo(0,0)}
+document.querySelectorAll('[data-nav]').forEach(b=>b.onclick=()=>{if(Object.prototype.hasOwnProperty.call(groupGames,b.dataset.nav)){newParty(b.dataset.nav);return}if(mode==='handoff'&&b.dataset.nav==='make')recipe=[];menu(b.dataset.nav)});
+show();
+
+</script></html>
